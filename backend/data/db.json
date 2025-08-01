@@ -1,0 +1,258 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "PNB"
+    },
+    {
+      "id": 2,
+      "name": "HDFC"
+    }
+  ],
+  "environments": [
+    {
+      "id": 1,
+      "name": "SIT"
+    },
+    {
+      "id": 2,
+      "name": "UAT"
+    },
+    {
+      "id": 3,
+      "name": "Pre-Prod"
+    },
+    {
+      "id": 4,
+      "name": "Prod"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "EC2",
+      "best_practices": [
+        {
+          "id": 1,
+          "description": "Use IAM roles instead of access keys for EC2 instances.",
+          "checked": false
+        },
+        {
+          "id": 2,
+          "description": "Enable detailed monitoring in CloudWatch.",
+          "checked": false
+        },
+        {
+          "id": 3,
+          "description": "Configure security groups to restrict unnecessary ports.",
+          "checked": false
+        },
+        {
+          "id": 4,
+          "description": "Enable encryption for EBS volumes.",
+          "checked": false
+        },
+        {
+          "id": 5,
+          "description": "Tag instances with appropriate metadata (e.g., environment, owner).",
+          "checked": false
+        },
+        {
+          "id": 1754074078847,
+          "checked": false,
+          "serviceId": "1",
+          "description": "hi"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "VPC",
+      "best_practices": [
+        {
+          "id": 1,
+          "description": "Enable VPC flow logs.",
+          "checked": false
+        },
+        {
+          "id": 2,
+          "description": "Use private subnets for sensitive resources.",
+          "checked": false
+        },
+        {
+          "id": 3,
+          "description": "Configure network ACLs to restrict traffic.",
+          "checked": false
+        },
+        {
+          "id": 4,
+          "description": "Enable DNS resolution and DNS hostnames.",
+          "checked": false
+        },
+        {
+          "id": 5,
+          "description": "Implement least privilege access for VPC endpoints.",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "S3",
+      "best_practices": [
+        {
+          "id": 1,
+          "description": "Enable versioning for S3 buckets.",
+          "checked": false
+        },
+        {
+          "id": 2,
+          "description": "Enable server-side encryption (SSE) for all objects.",
+          "checked": false
+        },
+        {
+          "id": 3,
+          "description": "Configure bucket access logging.",
+          "checked": false
+        },
+        {
+          "id": 4,
+          "description": "Restrict public access to buckets.",
+          "checked": false
+        },
+        {
+          "id": 5,
+          "description": "Use bucket policies to enforce least privilege access.",
+          "checked": false
+        }
+      ]
+    }
+  ],
+  "logging_monitoring": [
+    {
+      "id": 1,
+      "name": "Application Load Balancer (ALB)",
+      "description": "Enable access logs.",
+      "checked": false
+    },
+    {
+      "id": 2,
+      "name": "S3",
+      "description": "Enable bucket access logs.",
+      "checked": false
+    },
+    {
+      "id": 3,
+      "name": "CloudTrail",
+      "description": "Enable and configure CloudTrail for all regions.",
+      "checked": false
+    },
+    {
+      "id": 4,
+      "name": "AWS Config",
+      "description": "Enable AWS Config for resource tracking.",
+      "checked": false
+    },
+    {
+      "id": 5,
+      "name": "CloudWatch",
+      "description": "Enable alarms for critical metrics (e.g., CPU utilization, disk usage).",
+      "checked": false
+    },
+    {
+      "id": 6,
+      "name": "Grafana",
+      "description": "Verify Grafana setup for visualization.",
+      "checked": false
+    },
+    {
+      "id": 7,
+      "name": "EFK Stack",
+      "description": "Verify EFK setup for centralized logging.",
+      "checked": false
+    }
+  ],
+  "audit_trail": [
+    {
+      "id": 1754075312096,
+      "timestamp": "2025-08-01T19:08:32.096Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": true
+    },
+    {
+      "id": 1754075312890,
+      "timestamp": "2025-08-01T19:08:32.890Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": false
+    },
+    {
+      "id": 1754075358247,
+      "timestamp": "2025-08-01T19:09:18.247Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": true
+    },
+    {
+      "id": 1754075360668,
+      "timestamp": "2025-08-01T19:09:20.668Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": false
+    },
+    {
+      "id": 1754075379578,
+      "timestamp": "2025-08-01T19:09:39.578Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": true
+    },
+    {
+      "id": 1754075468111,
+      "timestamp": "2025-08-01T19:11:08.111Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": null,
+      "bestPracticeId": 2,
+      "checked": true
+    },
+    {
+      "id": 1754075498318,
+      "timestamp": "2025-08-01T19:11:38.318Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": null,
+      "bestPracticeId": 1,
+      "checked": false
+    },
+    {
+      "id": 1754075499593,
+      "timestamp": "2025-08-01T19:11:39.593Z",
+      "clientId": "1",
+      "environmentId": "1",
+      "serviceId": null,
+      "bestPracticeId": 2,
+      "checked": false
+    },
+    {
+      "id": 1754076214763,
+      "timestamp": "2025-08-01T19:23:34.763Z",
+      "clientId": "",
+      "environmentId": "",
+      "serviceId": 1,
+      "bestPracticeId": 1,
+      "checked": false
+    }
+  ]
+}
